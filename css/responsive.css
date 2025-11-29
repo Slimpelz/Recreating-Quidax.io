@@ -1,0 +1,694 @@
+
+@media (max-width: 768px) {
+   body{
+        overflow-y: scroll;
+        overflow-x: hidden;
+        margin: 0%;
+        padding: 0%;
+    }
+  * {
+        box-sizing: border-box;
+        padding: 0 auto;
+    }
+    header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 25px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+    box-sizing: border-box;
+    
+  }
+  
+    .quidax-logo{
+        width: 120px;
+        justify-content: flex-end;
+        align-content: right;
+    }
+
+    .navbar {
+        display: none;
+        flex-direction: column;
+        gap: 0px;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: white;
+        padding: 20px 10;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .signin-up{
+        display: flex;
+        gap: 0px;
+    }
+
+    .signin {
+        display: none;
+    }
+    .btn1{
+        background-color: rgb(97, 0, 165);
+        padding: 14px 30px;
+        font-size: 13px;
+        
+    }
+    .btn1:hover{
+        background-color: rgb(27, 235, 106);
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .nav-item {
+        gap: 8px;
+        padding: 10px 20px;
+    }
+
+    .trade-drop:hover,
+    .drop-down:hover {
+        transform: rotate(0deg);
+    }
+
+    h1 {
+        font-size: 50px;
+        line-height: 55px;
+        margin-top: 50px;
+        text-align: left;
+    }
+
+    #simple {
+        margin-top: 15px;
+        font-size: 16px;
+        text-align: left;
+    }
+
+    .herosection {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 30px 0;
+    }
+
+    .herosection-right {
+        width: 100%;
+        margin-top: 30px;
+    }
+    .herosection-img{
+        display: none;
+        }
+
+    .herosection-form {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding: 0px 10px 0;
+    }
+
+    .herosection input {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+
+    .herosection button {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+
+    .download {
+        margin-top: 30px;
+        display: flex;
+        gap: 0px;
+        padding: 0;
+        width: 100%;
+        
+    }
+
+    .download img {
+        width: 80%;
+    }
+
+    .slide-show {
+        gap: 8px;
+        padding: 0 px;          
+        border-radius: 10px;
+        width: 100%;
+    }
+
+    .slide {
+        padding: 20px 40px 0;      
+        width: 100%;                
+        border-radius: 10px;
+        margin-top: 80px;
+        scrollbar-width: none;
+        
+    }
+
+    .slide-show img {
+        width:300px;
+        height:120px;
+    }
+        
+    .market{
+        width: 100%;
+        padding: 0px 30px;
+        margin-top: 80px;
+    }
+    .market-nav {
+        display: flex;
+        gap: 20px;
+        padding: 0px;        
+        margin-bottom: 20px;
+        margin-top: 20px;    
+    }
+
+    .markh1{
+        font-size: 32px;
+        padding: 0; 
+        font-weight: 800;
+        text-align: left;
+        line-height: 1;
+
+    }
+
+    .market-btn ul {
+        padding: 0;                  
+        flex-wrap: wrap; 
+    }
+
+    .market-btn button {
+        font-size: 14px;             
+        padding: 8px 0px;
+    }
+
+    .tableone-container{
+        overflow-x:auto ;
+        width: 100%;
+        border-radius: .5em;
+    }
+
+    .tableone{
+        border-radius: .5em;
+        border-collapse:separate;
+        border-spacing: 0px;
+        border: solid 1px rgb(211, 209, 209);
+        width: 100%;
+        margin-left: 0px;
+        cursor: pointer;
+    }
+
+
+    table th:nth-child(2),
+    table td:nth-child(2),
+    table th:nth-child(5),
+    table td:nth-child(5)
+    {
+        display: none;
+    }
+
+    #coin-abbr{
+        font-size: 16px;
+        color: rgb(21, 21, 86);
+    }
+    .tableone th{
+        font-size: 15px;
+        font-weight: bold;
+        color: rgb(32,23,73);
+    }
+    .tableone th, td {
+        text-align: left;
+        padding: 15px 17px;
+        border-bottom: 1px solid rgb(211, 209, 209);
+    }
+
+    .tableone tr{
+        border: 1px solid rgb(224, 237, 237);
+    }
+    .tableone tr:nth-child(1) {
+        background-color: #f2f2f2;
+    }
+
+    .tableone tr:hover {
+        background-color: #f2f2f2;
+    }
+    .tableone tr:nth-child(5) {
+        background-color: white;
+    
+    }
+    .tableone tr:nth-child(1) {
+        background-color: #f2f2f2;
+    }
+
+    .table-button{
+        background-color: rgb(97, 0, 165);
+        padding-top: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-bottom: 5px;
+        font-size: 13px;
+        border-radius: 120px;
+        font-weight: bold;
+        color: rgb(255,255,255);
+        border: 0px;
+        cursor: pointer;
+    }
+    .table-button a{
+        color: white;
+        text-decoration: none;
+        font-weight: 800;
+    }
+    .table-button:hover{
+        background-color: rgb(27,235,106);
+    }
+
+    .coinlogo{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    .change{
+        gap: 15px;
+        display: flex;
+        align-items: center;
+    }
+    .last-p{
+        padding: 10px 10px;
+    }
+
+    .see-more td:nth-child(1),
+    .see-more td:nth-child(2),
+    .see-more td:nth-child(4),
+    .see-more td:nth-child(5){
+        display: none;
+    }
+
+    .see-more td{
+        border: none;
+        padding: 20px 30px;
+        display: flex;
+        justify-content: center;
+        transform: translateX(100px);
+    }
+
+    .see-more a{
+        color: rgb(97, 0, 165);
+        font-weight: 800;
+        font-size: 16px;
+        text-align: left;
+        justify-content: flex-start;
+        display: inline-flex;
+        text-decoration: none;
+    } 
+
+    .searchbox {
+        width: 100%;                
+        margin-right: 0;             
+        padding: 10px 40px 10px 12px;
+        display: none;
+    }
+
+
+    .why-quidax-con{
+        background-color:  #f2f2ec ;
+        border: 0px solid  #f2f2ec ;
+        width: 100%;
+        height: auto;
+        padding: 50px 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        align-items: center;
+        color:rgb(32,23,73) ;
+        margin-top: 50px;
+    }
+
+    .why-quidax{
+        background-color:  #f2f2ec ;
+        width: 100%;
+        height: auto;
+        padding: 0px 30px 0px;
+        display: grid;
+        color:rgb(32,23,73) ;
+    }
+
+    .why-quidax-img-con{
+        width: 100%;
+    }
+    .why-quidax-img {
+        width: 100%; 
+        margin-top: 10px;
+    }
+    .alltext{
+        width: 100%;
+        margin-top: 30px;
+    }
+
+    br{
+        display: none;
+    }
+
+    .why-quidax-texts h2 {
+        font-size: 28px; 
+        text-align: left; 
+    }
+
+    .why-quidax-texts-col {
+        display: block; 
+        margin-top: 30px;
+        margin-right: 0;
+        line-height: 22px;
+    }
+
+    .why-quidax-texts-col > div {
+        margin-bottom: 20px; 
+    }
+
+    .fast-transactions,
+    .tons {
+        padding-bottom: 20px;
+    }
+
+    .license-section {
+        flex-direction: column-reverse;      
+        gap: 30px;                    
+        padding: 50px 30px;           
+        text-align: center;  
+        width: 100%;   
+        margin-bottom: 80px;     
+    }
+
+    .license-section-texts {
+        display: block;
+        width: 100%;
+    }
+
+    .license-section-maintext {
+        font-size: 40px;              
+        line-height: 1.2;
+    }
+
+    .license-section-subtext {
+        font-size: 16px;             
+    }
+
+    .license-section-img {
+        width: 100%;                               
+    }
+
+
+    .Product-section {
+        padding: 0px 30px; 
+    }
+
+    #prodcut-main-text {
+        font-size: 40px;
+        text-align: left;
+        font-weight: 800;
+        line-height: 1;
+    }
+
+    #product-subtext {
+        font-size: 15px;
+        margin-top: -20px;
+        margin-bottom: 60px;
+    }
+
+    .productbox {
+        display: grid;
+        grid-auto-flow: column;      
+        grid-auto-columns: 250px;    
+        overflow-x: auto;            
+        gap: 16px;
+        scrollbar-width: none;  
+        margin-bottom: 80px;     
+    }
+
+    .box6, .box5, .box4,
+    .box3, .box2, .box7{
+        width: 100%;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+
+    }
+
+
+    .productbox::-webkit-scrollbar {
+        display: none;               
+    }
+
+    .productbox img {
+        width: 40%;
+    }
+
+    .productbox h5 {
+        font-size: 22px;
+    }
+
+    .productbox p {
+        font-size: 14px;
+    }
+
+    #link {
+        font-size: 16px;
+    }
+
+
+    .reviewsection {
+        padding: 20px;       
+    }
+
+    .reviews {
+        flex-direction: column;   
+        gap: 30px;                
+    }
+
+    .reviewsection img {
+        width: 40px;             
+        height: 40px;
+        padding: 10px 10px 0 0;
+        margin-right: 5px;
+        margin-top: 10px;
+    }
+
+    .maintext {
+        margin-top: -40;           
+        text-align: left;     
+        line-height: 1.2;
+        font-size: 20px;
+        
+    }
+
+    h3[lang=en] {
+        font-size: 20px;          
+        text-align: left;
+    }
+
+    .review-comment {
+        display: flex;           
+        align-items: flex-start;
+    }
+
+    .review-comment p {
+        font-size: 15px;
+        line-height: 22px;
+        
+    }
+
+    #portal-to-cryptocurrency-section{
+    background-color: #EC5DA0;
+    width: 100%;
+    display: flex;
+    gap: 50px;
+    flex-direction: column;
+    padding: 5px 30px 5px;
+    
+    }
+
+    .texts-and-download{
+    width: 100%;
+    margin-top: 50px;
+
+    } 
+    #portal {
+        font-size: 45px;                  
+        line-height: 50px;
+        text-align: center;
+        transform: translateY(0);
+            
+    }
+
+    #portalsubtext {
+        font-size: 16px;
+        margin-top: -20px;
+        text-align: center;
+    }
+
+    #downloads-icon{
+        width: 100%;  
+        display: flex; 
+        flex-direction: row; 
+        padding: 0px 30px;
+        align-items: center; 
+        gap: 10px;         
+        
+    }
+
+    #downloads-icon img {
+        width: 100%;  
+                        
+    }
+
+    .pinkphone-container {
+        width: 100%; 
+                                
+    }
+    .pinkphone {
+        width: 100%; 
+        margin-bottom: 55px;                      
+    }
+
+
+    .getintouch {
+        padding: 40px 30px 40px;   
+        text-align: center;        
+    }
+
+    .Community, .blog, .career{
+        text-align: left;
+    }
+
+    .getintouch-maintext {
+        font-size: 50px;           
+        line-height: 1;
+    }
+
+    .getintouch-col {
+        flex-direction: column;   
+        gap: 30px;                 
+        align-items: center;       
+    }
+
+    .getintouch-col h4 {
+        font-size: 18px;          
+    }
+
+    .getintouch-col a {
+        font-size: 16px;           
+    }
+
+
+
+    footer {
+        padding: 40px 0px 20px;     
+        text-align: left;          
+    }
+
+    .footer-container {
+        flex-direction: column;     
+        gap: 30px;                   
+        text-align: left;
+        padding: 0px 0px;
+    }
+    .all-list{
+        text-align: left;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }    
+    
+    .first-two-list{
+        display: flex;
+        text-align: left;
+    }
+
+    .second-two-list{
+        display: flex;
+        text-align: left;
+    }
+
+    .last-alone-list{
+        text-align: left;
+        display: flex;
+    }
+    .logo-side{
+        align-items: center;
+        justify-content: space-evenly;
+        text-align: left;
+        padding: 0px 40px;
+        
+    }
+    .quidax-footer-logo{
+        width: 50%;
+        padding: 0px; 
+    }
+
+    .iso-logo{
+        width: 50%;
+        transform: translateY(10); 
+        margin-top: 40px;
+    }
+
+    .logo-side-logos{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        width: 100%;
+        text-align: left;
+        padding: 0px 5px;
+        
+    }
+    .logo-side-text{
+        font-size: 14px;
+        margin-top: 20px;
+        justify-content: center;
+    }
+
+    .socialmedia-icons {
+        text-align: left;
+
+    }
+
+    .disclaimer {
+        transform: translateX(0);    
+        margin-top: 20px;
+        font-size: 13px;
+        text-align: left;
+        padding: 0px 30px;
+    }
+    #lastfoot{
+        line-height: 1.5;
+    }
+
+    hr {
+        transform: translateX(0);   
+        width: 100%;
+        margin-bottom: 60px;
+    }
+
+    .heading {
+        font-size: 18px;             
+    }
+
+    footer ul li{
+        line-height: 30px;       
+    }
+}
+
+
+
+
+
+
+    
+
+
